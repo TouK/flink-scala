@@ -19,7 +19,7 @@ Usage notes:
 
 ```bash
 rm $FLINK_HOME/lib/flink-scala*.jar
-wget https://repo1.maven.org/maven2/pl/touk/flink-scala_2.13/2.0.2/flink-scala_2.13-2.0.2-assembly.jar -O $FLINK_HOME/lib/flink-scala_2.13-2.0.2-assembly.jar
+wget https://repo1.maven.org/maven2/pl/touk/flink-scala_2.13/2.0.3/flink-scala_2.13-2.0.3-assembly.jar -O $FLINK_HOME/lib/flink-scala_2.13-2.0.3-assembly.jar
 ```
 
 ## Pre-built Flink images
