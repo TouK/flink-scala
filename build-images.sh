@@ -12,12 +12,14 @@ else
   OUTPUT_TYPE="docker"
 fi
 
-sbt "+clean; +assembly"
+JAR="flink-scala-assembly-${VERSION}.jar"
+if [[ ! -f "$JAR" ]]; then
+  sbt "+clean; +assembly"
+  cp "target/scala-2.13/${JAR}" .
+fi
 
 IMAGE_TAG="${VERSION}-flink${FLINK_VERSION}-scala_2.13"
 echo "Building Docker image with version: $IMAGE_TAG"
-
-cp target/scala-2.13/flink-scala-assembly-${VERSION}.jar .
 
 docker buildx build \
   --build-arg FLINK_VERSION=$FLINK_VERSION \
